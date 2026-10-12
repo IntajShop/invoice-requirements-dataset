@@ -1,0 +1,128 @@
+# Invoice requirements dataset
+
+VAT and GST rates, tax ID labels, standard invoice notes and e-invoicing rules for 18 countries plus a generic EU entry. Each value comes with its source and the date we checked it (the US entry has no rate, so it cites nothing). It's one JSON file, licensed CC BY 4.0.
+
+We maintain this data for the free [Intaj invoice maker](https://intaj.shop/tools/invoice-generator/?ref=github), which uses it to suggest tax lines when you pick a currency. We publish it on its own because anyone building an invoicing script, an accounting side project or a spreadsheet needs the same lookups.
+
+> **Not tax or legal advice.** Rates and rules change, and your own situation may need a different rate, an exemption or a different invoice wording. Check every value against the official source before you rely on it.
+
+## What's in it
+
+`presets.json` has one entry per country code:
+
+| Code | Country | Currency | Default rate | Other rates in the file | Tax ID label | E-invoicing warning |
+|---|---|---|---|---|---|---|
+| AE | United Arab Emirates | AED | VAT 5% | 0% | TRN | yes |
+| AU | Australia | AUD | GST 10% | | ABN | |
+| BE | Belgium | EUR | BTW 21% | 12%, 6% | BTW-nr / N° TVA | yes |
+| BR | Brazil | BRL | none (see below) | | CPF/CNPJ | yes |
+| CA | Canada | CAD | GST 5% | HST 13% (ON), 14% (NS), 15% (NB/NL/PE) | GST/HST No. | |
+| DE | Germany | EUR | USt 19% | 7% | USt-IdNr. | yes |
+| EG | Egypt | EGP | VAT 14% | 10% | رقم التسجيل الضريبي | yes |
+| ES | Spain | EUR | IVA 21% | 10%, 4%; IRPF withholding -15%, -7% | NIF | yes |
+| EU | Generic EU fallback | EUR | none | | VAT ID | |
+| FR | France | EUR | TVA 20% | 10%, 5.5% | SIRET | yes |
+| GB | United Kingdom | GBP | VAT 20% | 5%, 0% | VAT number | |
+| IT | Italy | EUR | IVA 22% | 10%, 5%, 4% | Partita IVA | yes |
+| JP | Japan | JPY | 消費税 10% | 8% (reduced) | 登録番号 | |
+| MA | Morocco | MAD | TVA 20% | 10% | ICE | |
+| NL | Netherlands | EUR | btw 21% | 9% | btw-id | |
+| PL | Poland | PLN | VAT 23% | 8%, 5% | NIP | yes |
+| PT | Portugal (mainland) | EUR | IVA 23% | 13%, 6% | NIF | |
+| SA | Saudi Arabia | SAR | VAT 15% | | الرقم الضريبي | yes |
+| US | United States | USD | none | sales tax (empty rate) | EIN | |
+
+Some gaps are on purpose:
+
+- US and Brazil have no default rate. US sales tax is set by states and cities. Brazil's ISS, ICMS and IPI depend on the city, the state and the service.
+- Some reduced rates are left out. France's 2.1% isn't there, and neither are Portugal's lower rates for the Azores and Madeira. Morocco only gets 10% as an alternative, because its reduced rates are being cut back under the 2024-2026 reform.
+- Tax names and labels stay in the local language (USt, TVA, 消費税, رقم التسجيل الضريبي), because that's how they appear on a real invoice.
+
+## E-invoicing: when a PDF is not enough
+
+In ten of the entries, structured e-invoicing is already mandatory or is being phased in, so a PDF invoice may not count as a valid invoice. These are Germany, France, Italy, Spain, Belgium, Poland, Saudi Arabia, the UAE, Egypt and Brazil. Each of them has `einvoiceWarning: true` and a one-line summary in `einvoiceNote`. For example:
+
+- Italy: invoices between Italian businesses go through the SdI as XML. A PDF is only a courtesy copy.
+- Belgium: VAT-registered businesses have had to exchange structured Peppol e-invoices with each other since 1 Jan 2026.
+- Poland: invoices are issued in KSeF; large taxpayers since 1 Feb 2026, the rest since 1 Apr 2026, and the smallest sellers have until the end of 2026.
+- Saudi Arabia: tax invoices must come from FATOORA-compliant software.
+
+The notes are short summaries with dates. They don't replace the rules themselves.
+
+## Fields
+
+```json
+{
+  "currency": "EUR",
+  "taxIdLabel": "USt-IdNr.",
+  "altTaxIdLabel": "Steuernummer",
+  "taxes": [{ "name": "USt", "rate": "19" }],
+  "alt": [{ "name": "USt", "rate": "7" }],
+  "notes": ["Gemäß § 19 UStG wird keine Umsatzsteuer berechnet.", "Reverse charge: ..."],
+  "einvoiceWarning": true,
+  "einvoiceNote": "Germany: all businesses must be able to receive B2B e-invoices since 1 Jan 2025; ...",
+  "verified": true,
+  "name": "Germany",
+  "sources": [
+    {
+      "covers": ["taxes", "alt"],
+      "kind": "official",
+      "url": "https://europa.eu/youreurope/business/taxation/vat/vat-rules-rates/index_en.htm",
+      "checked": "2026-10-11",
+      "note": "European Commission, Your Europe VAT rates table."
+    }
+  ]
+}
+```
+
+| Field | Meaning |
+|---|---|
+| `currency` | ISO 4217 code |
+| `taxIdLabel` / `altTaxIdLabel` | What the seller's tax number is usually called on an invoice; the alternative covers cases such as German sole traders who print their Steuernummer |
+| `taxIdPattern` | Regex for the ID, where the format is fixed (Japan only for now: `T` plus 13 digits) |
+| `taxes` | The default tax line(s). Empty where there is no sensible default |
+| `alt` | Other common rates. A negative rate is a withholding (Spain's IRPF) |
+| `notes` | Standard invoice wording, for example small-business exemption lines and the EU reverse-charge mention (Art. 196, Directive 2006/112/EC) |
+| `einvoiceWarning` / `einvoiceNote` | See the section above |
+| `verified` | The rate was confirmed on an official government or tax-authority source |
+| `sources` | Where each value came from: `covers` names the fields, `kind` is `official` or `secondary`, then `url` or `title`, and the `checked` date |
+
+Rates are strings with a dot as the decimal separator (`"5.5"`), so they don't pick up float rounding.
+
+`kind: "secondary"` means the fact came from secondary sources that quote the official text, which we didn't read ourselves. It applies to the e-invoicing dates for the UAE, Belgium, Spain and Italy. Treat those with extra care.
+
+Most EU rates come from the European Commission's [Your Europe VAT rates table](https://europa.eu/youreurope/business/taxation/vat/vat-rules-rates/index_en.htm).
+
+## Use it
+
+```bash
+curl -sL https://raw.githubusercontent.com/IntajShop/invoice-requirements-dataset/main/presets.json \
+  | jq '.countries.DE.taxes'
+```
+
+```python
+import json, urllib.request
+url = "https://raw.githubusercontent.com/IntajShop/invoice-requirements-dataset/main/presets.json"
+data = json.load(urllib.request.urlopen(url))
+print(data["countries"]["FR"]["einvoiceNote"])
+```
+
+If you need the values to stay fixed, point at a commit hash instead of `main`.
+
+## Updates
+
+We re-check every entry at least once a year and whenever a rate or an e-invoicing date changes. A change in the invoice maker and a change here ship together. [CHANGELOG.md](CHANGELOG.md) lists what changed and when.
+
+Found a wrong or outdated value? Please open an issue with a link to the official source. We only change a value when we can point to a source for it.
+
+## License and how to cite
+
+[CC BY 4.0](LICENSE). You can use, adapt and redistribute the data, commercially too, as long as you credit the source. For example:
+
+> Invoice requirements dataset by Intaj, https://github.com/IntajShop/invoice-requirements-dataset, CC BY 4.0. Version 1.0.0, checked 2026-10-11.
+
+The license covers this compilation. The official texts it points to belong to their publishers.
+
+## Used in
+
+[Intaj invoice maker](https://intaj.shop/tools/invoice-generator/?ref=github): a free invoice generator that runs in your browser. No sign-up, and the data stays on your device.
