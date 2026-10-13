@@ -2,6 +2,9 @@
 
 Dates are when the change was published. Each source inside `presets.json` carries its own `checked` date.
 
+## 1.1.0 (2026-10-14)
+- Removed Saudi Arabia (SA). The dataset now covers 17 countries plus a generic EU entry.
+
 ## 1.0.0 (2026-10-13)
 
 First public release.

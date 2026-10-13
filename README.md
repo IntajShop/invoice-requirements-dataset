@@ -1,6 +1,6 @@
 # Invoice requirements dataset
 
-VAT and GST rates, tax ID labels, standard invoice notes and e-invoicing rules for 18 countries plus a generic EU entry. Each value comes with its source and the date we checked it (the US entry has no rate, so it cites nothing). It's one JSON file, licensed CC BY 4.0.
+VAT and GST rates, tax ID labels, standard invoice notes and e-invoicing rules for 17 countries plus a generic EU entry. Each value comes with its source and the date we checked it (the US entry has no rate, so it cites nothing). It's one JSON file, licensed CC BY 4.0.
 
 We maintain this data for the free [Intaj invoice maker](https://intaj.shop/tools/invoice-generator/?ref=github), which uses it to suggest tax lines when you pick a currency. We publish it on its own because anyone building an invoicing script, an accounting side project or a spreadsheet needs the same lookups.
 
@@ -29,7 +29,6 @@ We maintain this data for the free [Intaj invoice maker](https://intaj.shop/tool
 | NL | Netherlands | EUR | btw 21% | 9% | btw-id | |
 | PL | Poland | PLN | VAT 23% | 8%, 5% | NIP | yes |
 | PT | Portugal (mainland) | EUR | IVA 23% | 13%, 6% | NIF | |
-| SA | Saudi Arabia | SAR | VAT 15% | | الرقم الضريبي | yes |
 | US | United States | USD | none | sales tax (empty rate) | EIN | |
 
 Some gaps are on purpose:
@@ -40,12 +39,11 @@ Some gaps are on purpose:
 
 ## E-invoicing: when a PDF is not enough
 
-In ten of the entries, structured e-invoicing is already mandatory or is being phased in, so a PDF invoice may not count as a valid invoice. These are Germany, France, Italy, Spain, Belgium, Poland, Saudi Arabia, the UAE, Egypt and Brazil. Each of them has `einvoiceWarning: true` and a one-line summary in `einvoiceNote`. For example:
+In nine of the entries, structured e-invoicing is already mandatory or is being phased in, so a PDF invoice may not count as a valid invoice. These are Germany, France, Italy, Spain, Belgium, Poland, the UAE, Egypt and Brazil. Each of them has `einvoiceWarning: true` and a one-line summary in `einvoiceNote`. For example:
 
 - Italy: invoices between Italian businesses go through the SdI as XML. A PDF is only a courtesy copy.
 - Belgium: VAT-registered businesses have had to exchange structured Peppol e-invoices with each other since 1 Jan 2026.
 - Poland: invoices are issued in KSeF; large taxpayers since 1 Feb 2026, the rest since 1 Apr 2026, and the smallest sellers have until the end of 2026.
-- Saudi Arabia: tax invoices must come from FATOORA-compliant software.
 
 The notes are short summaries with dates. They don't replace the rules themselves.
 
@@ -119,7 +117,7 @@ Found a wrong or outdated value? Please open an issue with a link to the officia
 
 [CC BY 4.0](LICENSE). You can use, adapt and redistribute the data, commercially too, as long as you credit the source. For example:
 
-> Invoice requirements dataset by Intaj, https://github.com/IntajShop/invoice-requirements-dataset, CC BY 4.0. Version 1.0.0, checked 2026-10-11.
+> Invoice requirements dataset by Intaj, https://github.com/IntajShop/invoice-requirements-dataset, CC BY 4.0. Version 1.1.0, checked 2026-10-11 (Saudi Arabia removed 2026-10-14).
 
 The license covers this compilation. The official texts it points to belong to their publishers.
 

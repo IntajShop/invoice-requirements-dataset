@@ -684,34 +684,6 @@
       ],
       "verified": true
     },
-    "SA": {
-      "alt": [],
-      "currency": "SAR",
-      "einvoiceNote": "Saudi Arabia: e-invoicing (FATOORA) is mandatory for VAT-registered businesses; tax invoices must come from compliant e-invoicing software, so a PDF from this app is not a valid tax invoice.",
-      "einvoiceWarning": true,
-      "name": "Saudi Arabia",
-      "notes": [],
-      "sources": [
-        {
-          "checked": "2026-10-11",
-          "covers": [
-            "taxes",
-            "einvoiceNote"
-          ],
-          "kind": "official",
-          "note": "ZATCA E-Invoicing Detailed Guideline; VAT is 15% since 1 Jul 2020.",
-          "url": "https://zatca.gov.sa/en/E-Invoicing/Introduction/Guidelines/Documents/E-Invoicing_Detailed__Guideline.pdf"
-        }
-      ],
-      "taxIdLabel": "الرقم الضريبي",
-      "taxes": [
-        {
-          "name": "ضريبة القيمة المضافة",
-          "rate": "15"
-        }
-      ],
-      "verified": true
-    },
     "US": {
       "alt": [
         {
@@ -730,11 +702,11 @@
       "verified": true
     }
   },
-  "countryCount": 19,
+  "countryCount": 18,
   "disclaimer": "Not tax or legal advice. Rates and rules change; verify every value with the official source before you rely on it.",
   "license": "CC-BY-4.0",
   "name": "Invoice requirements dataset",
   "updated": "2026-10-13",
   "usedBy": "https://intaj.shop/tools/invoice-generator/?ref=github",
-  "version": "1.0.0"
+  "version": "1.1.0"
 }
