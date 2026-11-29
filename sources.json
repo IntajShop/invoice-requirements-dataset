@@ -1,0 +1,415 @@
+{
+  "_about": "Hand-maintained source list for presets.json. export_dataset.py merges it with site/assets/js/invoice/presets.js. Every preset code needs an entry here. kind: official = read on a government or tax-authority page; secondary = the fact came from secondary sources that quote the official text, which we did not read ourselves.",
+  "meta": {
+    "version": "1.4.0",
+    "updated": "2026-11-21"
+  },
+  "countries": {
+    "AE": {
+      "name": "United Arab Emirates",
+      "sources": [
+        {
+          "covers": [
+            "taxes",
+            "alt"
+          ],
+          "kind": "official",
+          "url": "https://u.ae/en/information-and-services/finance-and-investment/taxation/vat/valueaddedtaxvat",
+          "checked": "2026-10-11"
+        },
+        {
+          "covers": [
+            "einvoiceNote"
+          ],
+          "kind": "official",
+          "url": "https://tax.gov.ae/Datafolder/Files/Pdf/2026/legislation/Ministerial%20Decision%20No.%20244%20of%202025%20on%20The%20Implementation%20of%20the%20Electronic%20Invoicing%20System%20-%20publishing%20-%2007%202026.pdf",
+          "title": "Ministerial Decision No. 244 of 2025 on the Implementation of the Electronic Invoicing System, as amended by No. 66 of 2026 (Articles 4 and 5; consolidated text published by the Federal Tax Authority); programme page: https://mof.gov.ae/en/about-ministry/mof-initiatives/einvoicing/",
+          "checked": "2026-11-18"
+        }
+      ]
+    },
+    "AU": {
+      "name": "Australia",
+      "sources": [
+        {
+          "covers": [
+            "taxes"
+          ],
+          "kind": "official",
+          "url": "https://www.ato.gov.au/businesses-and-organisations/international-tax-for-business/gst-for-non-resident-businesses/how-australian-gst-works",
+          "checked": "2026-10-11",
+          "note": "ato.gov.au blocks automated fetches; the 10% rate was confirmed from ATO pages through search results."
+        }
+      ]
+    },
+    "BE": {
+      "name": "Belgium",
+      "sources": [
+        {
+          "covers": [
+            "taxes",
+            "alt"
+          ],
+          "kind": "official",
+          "url": "https://europa.eu/youreurope/business/taxation/vat/vat-rules-rates/index_en.htm",
+          "checked": "2026-10-11",
+          "note": "European Commission, Your Europe VAT rates table."
+        },
+        {
+          "covers": [
+            "einvoiceNote"
+          ],
+          "kind": "secondary",
+          "url": "https://einvoice.belgium.be",
+          "checked": "2026-10-11",
+          "note": "FPS Finance e-invoicing portal; the dates came from secondary sources quoting it."
+        }
+      ]
+    },
+    "BR": {
+      "name": "Brazil",
+      "sources": [
+        {
+          "covers": [
+            "einvoiceNote"
+          ],
+          "kind": "official",
+          "url": "https://www.nfe.fazenda.gov.br/portal/principal.aspx",
+          "checked": "2026-10-13",
+          "note": "National NF-e portal. No default rate is given because ISS, ICMS and IPI depend on the city, the state and the service."
+        }
+      ]
+    },
+    "CA": {
+      "name": "Canada",
+      "sources": [
+        {
+          "covers": [
+            "taxes",
+            "alt"
+          ],
+          "kind": "official",
+          "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/charge-collect-which-rate/calculator.html",
+          "checked": "2026-10-11",
+          "note": "Nova Scotia HST is 14% since 1 Apr 2025 (was 15%)."
+        }
+      ]
+    },
+    "DE": {
+      "name": "Germany",
+      "sources": [
+        {
+          "covers": [
+            "taxes",
+            "alt"
+          ],
+          "kind": "official",
+          "url": "https://europa.eu/youreurope/business/taxation/vat/vat-rules-rates/index_en.htm",
+          "checked": "2026-10-11",
+          "note": "European Commission, Your Europe VAT rates table."
+        },
+        {
+          "covers": [
+            "einvoiceNote"
+          ],
+          "kind": "official",
+          "url": "https://www.bundesfinanzministerium.de/Content/DE/FAQ/e-rechnung.html",
+          "checked": "2026-10-11",
+          "note": "Federal Ministry of Finance (BMF) e-invoicing FAQ."
+        }
+      ]
+    },
+    "EG": {
+      "name": "Egypt",
+      "sources": [
+        {
+          "covers": [
+            "taxes",
+            "alt"
+          ],
+          "kind": "official",
+          "url": "https://www.eta.gov.eg/sites/default/files/2023-03/digital-service-guide-english.pdf",
+          "checked": "2026-10-11",
+          "note": "Egyptian Tax Authority guide dated March 2023; recent secondary sources still give 14%."
+        },
+        {
+          "covers": [
+            "einvoiceNote"
+          ],
+          "kind": "official",
+          "title": "Law No. 206 of 2020 (Unified Tax Procedures Law)",
+          "checked": "2026-10-11"
+        }
+      ]
+    },
+    "ES": {
+      "name": "Spain",
+      "sources": [
+        {
+          "covers": [
+            "taxes",
+            "alt"
+          ],
+          "kind": "official",
+          "url": "https://europa.eu/youreurope/business/taxation/vat/vat-rules-rates/index_en.htm",
+          "checked": "2026-10-11",
+          "note": "European Commission, Your Europe VAT rates table (IVA rates)."
+        },
+        {
+          "covers": [
+            "alt"
+          ],
+          "kind": "official",
+          "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/folleto-actividades-economicas/7-otras-obligaciones-fiscales-retenciones.html",
+          "checked": "2026-10-11",
+          "note": "AEAT withholding (IRPF): 15% general, 7% in the start year and the two years after it."
+        },
+        {
+          "covers": [
+            "einvoiceNote"
+          ],
+          "kind": "secondary",
+          "title": "Ley 18/2022 and RD 238/2026; the 2027/2028 dates come from secondary sources quoting Orden HAC/1028/2026, not read in the BOE",
+          "checked": "2026-10-11"
+        },
+        {
+          "covers": [
+            "einvoiceNote"
+          ],
+          "kind": "secondary",
+          "title": "VeriFactu: RD 1007/2023, dates set by RDL 15/2025 of 2 Dec 2025 (BOE 3 Dec 2025); read in secondary sources quoting the BOE, not in the BOE itself. The 5 Oct 2026 announcement of a delay to Oct 2028 was not law when checked",
+          "checked": "2026-11-09"
+        }
+      ]
+    },
+    "EU": {
+      "name": "European Union (generic fallback, no default rate)",
+      "sources": [
+        {
+          "covers": [
+            "notes"
+          ],
+          "kind": "official",
+          "url": "https://eur-lex.europa.eu/eli/dir/2006/112/oj",
+          "checked": "2026-10-13",
+          "note": "Council Directive 2006/112/EC, Article 196 (reverse charge)."
+        }
+      ]
+    },
+    "FR": {
+      "name": "France",
+      "sources": [
+        {
+          "covers": [
+            "taxes",
+            "alt"
+          ],
+          "kind": "official",
+          "url": "https://europa.eu/youreurope/business/taxation/vat/vat-rules-rates/index_en.htm",
+          "checked": "2026-10-11",
+          "note": "European Commission, Your Europe VAT rates table. The 2.1% super-reduced rate is not included."
+        },
+        {
+          "covers": [
+            "einvoiceNote"
+          ],
+          "kind": "official",
+          "title": "impots.gouv.fr, guide pratique de démarrage au 1er septembre 2026",
+          "checked": "2026-10-11"
+        }
+      ]
+    },
+    "GB": {
+      "name": "United Kingdom",
+      "sources": [
+        {
+          "covers": [
+            "taxes",
+            "alt"
+          ],
+          "kind": "official",
+          "url": "https://www.gov.uk/vat-rates",
+          "checked": "2026-10-11"
+        }
+      ]
+    },
+    "IT": {
+      "name": "Italy",
+      "sources": [
+        {
+          "covers": [
+            "taxes",
+            "alt"
+          ],
+          "kind": "official",
+          "url": "https://europa.eu/youreurope/business/taxation/vat/vat-rules-rates/index_en.htm",
+          "checked": "2026-10-11",
+          "note": "European Commission, Your Europe VAT rates table."
+        },
+        {
+          "covers": [
+            "einvoiceNote"
+          ],
+          "kind": "secondary",
+          "title": "DL 36/2022 art. 18 and Agenzia delle Entrate FAQ 150 of 22 Dec 2022, seen through secondary sources",
+          "checked": "2026-10-11"
+        }
+      ]
+    },
+    "JP": {
+      "name": "Japan",
+      "sources": [
+        {
+          "covers": [
+            "taxes",
+            "alt"
+          ],
+          "kind": "official",
+          "url": "https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/01.htm",
+          "checked": "2026-10-11"
+        },
+        {
+          "covers": [
+            "taxIdLabel",
+            "taxIdPattern"
+          ],
+          "kind": "official",
+          "url": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6498.htm",
+          "checked": "2026-10-11",
+          "note": "Qualified invoice registration number: T plus 13 digits."
+        }
+      ]
+    },
+    "MA": {
+      "name": "Morocco",
+      "sources": [
+        {
+          "covers": [
+            "taxes",
+            "alt"
+          ],
+          "kind": "official",
+          "url": "https://www.tax.gov.ma",
+          "checked": "2026-10-11",
+          "note": "DGI: Code Général des Impôts 2026, art. 98, and the DGI VAT page. Reduced rates are being cut back by the 2024-2026 reform, so only 10% is listed as an alternative."
+        }
+      ]
+    },
+    "NL": {
+      "name": "Netherlands",
+      "sources": [
+        {
+          "covers": [
+            "taxes",
+            "alt"
+          ],
+          "kind": "official",
+          "url": "https://europa.eu/youreurope/business/taxation/vat/vat-rules-rates/index_en.htm",
+          "checked": "2026-10-11",
+          "note": "European Commission, Your Europe VAT rates table."
+        }
+      ]
+    },
+    "PL": {
+      "name": "Poland",
+      "sources": [
+        {
+          "covers": [
+            "taxes",
+            "alt"
+          ],
+          "kind": "official",
+          "url": "https://europa.eu/youreurope/business/taxation/vat/vat-rules-rates/index_en.htm",
+          "checked": "2026-10-11",
+          "note": "European Commission, Your Europe VAT rates table."
+        },
+        {
+          "covers": [
+            "einvoiceNote"
+          ],
+          "kind": "official",
+          "url": "https://ksef.podatki.gov.pl/informacje-ogolne-ksef-20/zakres-obowiazkowego-ksef/",
+          "checked": "2026-10-11"
+        }
+      ]
+    },
+    "PT": {
+      "name": "Portugal (mainland)",
+      "sources": [
+        {
+          "covers": [
+            "taxes",
+            "alt"
+          ],
+          "kind": "official",
+          "url": "https://europa.eu/youreurope/business/taxation/vat/vat-rules-rates/index_en.htm",
+          "checked": "2026-10-11",
+          "note": "European Commission, Your Europe VAT rates table. Azores and Madeira have lower rates."
+        },
+        {
+          "covers": [
+            "einvoiceNote",
+            "einvoiceWarning"
+          ],
+          "kind": "secondary",
+          "title": "ATCUD code and fiscal QR code on invoices (Portaria 195/2020, Autoridade Tributária); read in secondary sources, not in the Diário da República itself",
+          "checked": "2026-11-09"
+        }
+      ]
+    },
+    "US": {
+      "name": "United States",
+      "sources": [],
+      "noSourceReason": "No rate is given: sales tax is set by states and localities and there is no national rate."
+    },
+    "KR": {
+      "name": "South Korea",
+      "sources": [
+        {
+          "covers": [
+            "taxes",
+            "alt",
+            "taxIdLabel",
+            "taxIdPattern"
+          ],
+          "kind": "secondary",
+          "title": "Value Added Tax Act: 10% standard rate, 0% zero rate for exports; 10-digit business registration number (facts taken from secondary sources; the National Tax Service page was not read)",
+          "checked": "2026-10-18"
+        },
+        {
+          "covers": [
+            "einvoiceNote"
+          ],
+          "kind": "secondary",
+          "url": "https://vatit.com/e-invoicing-guide/south-korea",
+          "title": "Electronic tax invoice phase-in for sole proprietors, KRW 80M threshold from 1 July 2024 (secondary source; NTS notice not read)",
+          "checked": "2026-10-18"
+        }
+      ]
+    },
+    "JO": {
+      "name": "Jordan",
+      "sources": [
+        {
+          "covers": [
+            "einvoiceNote"
+          ],
+          "kind": "official",
+          "url": "https://istd.gov.jo/En/NewsDetails/Income_and_Sales_Tax_The_Invoicing_System_Is_Not_Intended_to_Impose_Taxes",
+          "title": "Income and Sales Tax Department: the invoicing system is not intended to impose taxes (legal basis, who must issue through the system)",
+          "checked": "2026-11-21"
+        },
+        {
+          "covers": [
+            "einvoiceNote"
+          ],
+          "kind": "official",
+          "url": "https://istd.gov.jo/AR/NewsDetails/%D8%B4%D8%B1%D8%A7%D8%A1_%D8%A7%D9%84%D8%B3%D9%84%D8%B9_%D9%88%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA",
+          "title": "ISTD notice (Arabic) on purchases of goods and services: from 1 April 2025 expenses only with invoices from the national e-invoicing system or a linked system",
+          "checked": "2026-11-21"
+        }
+      ],
+      "noSourceReason": "No default tax rate: the general sales tax rate was not read on an official source yet, so taxes is empty and the alternative has no rate."
+    }
+  }
+}

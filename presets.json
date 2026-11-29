@@ -24,12 +24,13 @@
           "url": "https://u.ae/en/information-and-services/finance-and-investment/taxation/vat/valueaddedtaxvat"
         },
         {
-          "checked": "2026-10-11",
+          "checked": "2026-11-18",
           "covers": [
             "einvoiceNote"
           ],
-          "kind": "secondary",
-          "title": "Ministerial Decisions No. 243 and 244 of 2025 (dates taken from secondary sources; the Ministry of Finance page was not read)"
+          "kind": "official",
+          "title": "Ministerial Decision No. 244 of 2025 on the Implementation of the Electronic Invoicing System, as amended by No. 66 of 2026 (Articles 4 and 5; consolidated text published by the Federal Tax Authority); programme page: https://mof.gov.ae/en/about-ministry/mof-initiatives/einvoicing/",
+          "url": "https://tax.gov.ae/Datafolder/Files/Pdf/2026/legislation/Ministerial%20Decision%20No.%20244%20of%202025%20on%20The%20Implementation%20of%20the%20Electronic%20Invoicing%20System%20-%20publishing%20-%2007%202026.pdf"
         }
       ],
       "taxIdLabel": "TRN",
@@ -79,6 +80,7 @@
         }
       ],
       "currency": "EUR",
+      "einvExport": true,
       "einvoiceNote": "Belgium: since 1 Jan 2026 all VAT-registered businesses must exchange structured e-invoices (Peppol) with each other; fines apply since the grace period ended on 31 Mar 2026.",
       "einvoiceWarning": true,
       "name": "Belgium",
@@ -186,6 +188,7 @@
       ],
       "altTaxIdLabel": "Steuernummer",
       "currency": "EUR",
+      "einvExport": true,
       "einvoiceNote": "Germany: all businesses must be able to receive B2B e-invoices since 1 Jan 2025; issuing them is mandatory from 1 Jan 2027 (prior-year turnover over EUR 800,000) and for all from 1 Jan 2028 (Kleinunternehmer exempt).",
       "einvoiceWarning": true,
       "name": "Germany",
@@ -284,7 +287,7 @@
         }
       ],
       "currency": "EUR",
-      "einvoiceNote": "Spain: mandatory B2B e-invoicing (Ley Crea y Crece, RD 238/2026) is phased in: companies over EUR 8M from Oct 2027, everyone else from Oct 2028. Verifactu invoicing-software rules apply separately.",
+      "einvoiceNote": "Spain: mandatory B2B e-invoicing (Ley Crea y Crece, RD 238/2026) is phased in: companies over EUR 8M from Oct 2027, everyone else from Oct 2028. Separately, VeriFactu (RD 1007/2023, dates set by RDL 15/2025 of 2 Dec 2025, BOE 3 Dec 2025) requires compliant invoicing software that adds a QR code: from 1 Jan 2027 for companies, 1 Jul 2027 for the self-employed. A further delay to Oct 2028 was announced on 5 Oct 2026 but was not in the BOE when checked (9 Nov 2026). This app is not VeriFactu software.",
       "einvoiceWarning": true,
       "name": "Spain",
       "notes": [
@@ -317,6 +320,14 @@
           ],
           "kind": "secondary",
           "title": "Ley 18/2022 and RD 238/2026; the 2027/2028 dates come from secondary sources quoting Orden HAC/1028/2026, not read in the BOE"
+        },
+        {
+          "checked": "2026-11-09",
+          "covers": [
+            "einvoiceNote"
+          ],
+          "kind": "secondary",
+          "title": "VeriFactu: RD 1007/2023, dates set by RDL 15/2025 of 2 Dec 2025 (BOE 3 Dec 2025); read in secondary sources quoting the BOE, not in the BOE itself. The 5 Oct 2026 announcement of a delay to Oct 2028 was not law when checked"
         }
       ],
       "taxIdLabel": "NIF",
@@ -331,6 +342,7 @@
     "EU": {
       "alt": [],
       "currency": "EUR",
+      "einvExport": true,
       "einvoiceWarning": false,
       "name": "European Union (generic fallback, no default rate)",
       "notes": [
@@ -364,6 +376,7 @@
       ],
       "altTaxIdLabel": "N° TVA intracommunautaire",
       "currency": "EUR",
+      "einvExport": true,
       "einvoiceNote": "France: since 1 Sep 2026 every business must be able to receive e-invoices via an approved platform and large/mid-size companies must issue them; SMEs and micro-businesses must issue from 1 Sep 2027.",
       "einvoiceWarning": true,
       "name": "France",
@@ -487,6 +500,42 @@
       ],
       "verified": true
     },
+    "JO": {
+      "alt": [
+        {
+          "name": "General sales tax",
+          "rate": ""
+        }
+      ],
+      "currency": "JOD",
+      "einvoiceNote": "Jordan: businesses bound by the national e-invoicing system (ISTD) must issue their invoices through it; since 1 Apr 2025 purchases count as expenses only with invoices from that system or one linked to it. A PDF from this app is not such an invoice.",
+      "einvoiceWarning": true,
+      "name": "Jordan",
+      "noSourceReason": "No default tax rate: the general sales tax rate was not read on an official source yet, so taxes is empty and the alternative has no rate.",
+      "notes": [],
+      "sources": [
+        {
+          "checked": "2026-11-21",
+          "covers": [
+            "einvoiceNote"
+          ],
+          "kind": "official",
+          "title": "Income and Sales Tax Department: the invoicing system is not intended to impose taxes (legal basis, who must issue through the system)",
+          "url": "https://istd.gov.jo/En/NewsDetails/Income_and_Sales_Tax_The_Invoicing_System_Is_Not_Intended_to_Impose_Taxes"
+        },
+        {
+          "checked": "2026-11-21",
+          "covers": [
+            "einvoiceNote"
+          ],
+          "kind": "official",
+          "title": "ISTD notice (Arabic) on purchases of goods and services: from 1 April 2025 expenses only with invoices from the national e-invoicing system or a linked system",
+          "url": "https://istd.gov.jo/AR/NewsDetails/%D8%B4%D8%B1%D8%A7%D8%A1_%D8%A7%D9%84%D8%B3%D9%84%D8%B9_%D9%88%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA"
+        }
+      ],
+      "taxIdLabel": "Tax number",
+      "taxes": []
+    },
     "JP": {
       "alt": [
         {
@@ -524,6 +573,50 @@
       "taxes": [
         {
           "name": "消費税",
+          "rate": "10"
+        }
+      ],
+      "verified": true
+    },
+    "KR": {
+      "alt": [
+        {
+          "name": "영세율",
+          "rate": "0"
+        }
+      ],
+      "currency": "KRW",
+      "einvoiceNote": "South Korea: corporations and sole proprietors above the NTS turnover threshold (KRW 80M since Jul 2024) must issue tax invoices (세금계산서) electronically via Hometax or an accredited system; a document from this app is a commercial invoice or quote only.",
+      "einvoiceWarning": true,
+      "name": "South Korea",
+      "notes": [],
+      "sources": [
+        {
+          "checked": "2026-10-18",
+          "covers": [
+            "taxes",
+            "alt",
+            "taxIdLabel",
+            "taxIdPattern"
+          ],
+          "kind": "secondary",
+          "title": "Value Added Tax Act: 10% standard rate, 0% zero rate for exports; 10-digit business registration number (facts taken from secondary sources; the National Tax Service page was not read)"
+        },
+        {
+          "checked": "2026-10-18",
+          "covers": [
+            "einvoiceNote"
+          ],
+          "kind": "secondary",
+          "title": "Electronic tax invoice phase-in for sole proprietors, KRW 80M threshold from 1 July 2024 (secondary source; NTS notice not read)",
+          "url": "https://vatit.com/e-invoicing-guide/south-korea"
+        }
+      ],
+      "taxIdLabel": "사업자등록번호",
+      "taxIdPattern": "^\\d{3}-?\\d{2}-?\\d{5}$",
+      "taxes": [
+        {
+          "name": "부가가치세",
           "rate": "10"
         }
       ],
@@ -572,6 +665,7 @@
         }
       ],
       "currency": "EUR",
+      "einvExport": true,
       "einvoiceWarning": false,
       "name": "Netherlands",
       "notes": [
@@ -658,7 +752,8 @@
         }
       ],
       "currency": "EUR",
-      "einvoiceWarning": false,
+      "einvoiceNote": "Portugal: invoices must carry an ATCUD code (and, when issued by certified software, the fiscal QR code; Portaria 195/2020), so they are issued with AT-certified invoicing software, on AT-authorised pre-printed forms, or on the Portal das Finanças (fatura-recibo for the self-employed). A document from this app is a quote, pro forma or record, and its payment QR is not the fiscal QR.",
+      "einvoiceWarning": true,
       "name": "Portugal (mainland)",
       "notes": [
         "Reverse charge: VAT to be accounted for by the recipient (Art. 196 Directive 2006/112/EC)"
@@ -673,6 +768,15 @@
           "kind": "official",
           "note": "European Commission, Your Europe VAT rates table. Azores and Madeira have lower rates.",
           "url": "https://europa.eu/youreurope/business/taxation/vat/vat-rules-rates/index_en.htm"
+        },
+        {
+          "checked": "2026-11-09",
+          "covers": [
+            "einvoiceNote",
+            "einvoiceWarning"
+          ],
+          "kind": "secondary",
+          "title": "ATCUD code and fiscal QR code on invoices (Portaria 195/2020, Autoridade Tributária); read in secondary sources, not in the Diário da República itself"
         }
       ],
       "taxIdLabel": "NIF",
@@ -702,11 +806,11 @@
       "verified": true
     }
   },
-  "countryCount": 18,
+  "countryCount": 20,
   "disclaimer": "Not tax or legal advice. Rates and rules change; verify every value with the official source before you rely on it.",
   "license": "CC-BY-4.0",
   "name": "Invoice requirements dataset",
-  "updated": "2026-10-13",
-  "usedBy": "https://intaj.shop/tools/invoice-generator/?ref=github",
-  "version": "1.1.0"
+  "updated": "2026-11-21",
+  "usedBy": "https://intaj.shop/tools/invoice-generator/?ref=dataset",
+  "version": "1.4.0"
 }

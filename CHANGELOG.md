@@ -2,6 +2,20 @@
 
 Dates are when the change was published. Each source inside `presets.json` carries its own `checked` date.
 
+## 1.4.0 (2026-11-21)
+- Added Jordan (JO): currency JOD, `einvoiceWarning` true, with an `einvoiceNote` on the national e-invoicing system of the Income and Sales Tax Department (businesses bound by it issue their invoices through it; since 1 April 2025 purchases count as expenses only with invoices from that system or one linked to it). Both sources are ISTD pages, `kind: "official"`, read 2026-11-21. No default tax rate: the general sales tax rate was not read on an official page yet, so `taxes` is empty and the alternative "General sales tax" has no rate. The dataset now covers 19 countries plus a generic EU entry.
+
+## 1.3.1 (2026-11-18)
+- United Arab Emirates (AE): the e-invoicing dates are now read at the official text (Ministerial Decision No. 244 of 2025 as amended by No. 66 of 2026, Articles 4 and 5: voluntary from 1 July 2026, revenue of AED 50 million or more by 1 January 2027, other businesses by 1 July 2027). The source is now `kind: "official"`. The values did not change. The same text says business-to-consumer transactions are not subject to the system until a later decision.
+
+## 1.3.0 (2026-11-11)
+- Portugal (PT): `einvoiceWarning` is now true, with an `einvoiceNote` on the ATCUD code and fiscal QR code (Portaria 195/2020). Source marked `kind: "secondary"`.
+- Spain (ES): `einvoiceNote` adds the VeriFactu software rules (RD 1007/2023, dates from RDL 15/2025: 1 Jan 2027 companies, 1 Jul 2027 self-employed) and says the announced delay to Oct 2028 was not law when checked (9 Nov 2026). Source marked `kind: "secondary"`.
+- The dataset is now published at https://intaj.shop/data/invoice-requirements/ with a CSV copy. The GitHub repository is unavailable for now.
+
+## 1.2.0 (2026-10-18)
+- Added South Korea (KR): VAT 10%, zero rate 0%, business registration number format, electronic tax invoice note (KRW 80M threshold for sole proprietors since 1 July 2024). Both KR sources are secondary and marked `kind: "secondary"`. The dataset now covers 18 countries plus a generic EU entry.
+
 ## 1.1.0 (2026-10-14)
 - Removed Saudi Arabia (SA). The dataset now covers 17 countries plus a generic EU entry.
 
