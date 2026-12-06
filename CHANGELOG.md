@@ -2,6 +2,10 @@
 
 Dates are when the change was published. Each source inside `presets.json` carries its own `checked` date.
 
+## 1.5.0 (2026-12-04)
+- Added Colombia (CO, COP, NIT, IVA 19% with 5% and 0% alternatives), Chile (CL, CLP, RUT, IVA 19%) and Argentina (AR, ARS, CUIT, IVA 21% with 10.5% and 27% alternatives). The rates were read at the official texts on 2026-12-03 (Estatuto Tributario arts. 468 and 468-1; SII FAQ on the IVA rate, DL 825 art. 14; Ley de IVA t.o. 1997 art. 28). All three carry `einvoiceWarning` true: tax invoices there are national electronic documents (DIAN, SII DTE, ARCA), so a PDF is a commercial invoice or quote only. Those e-invoicing notes are marked `kind: "secondary"`: we did not read the obligation in an official legal text. The dataset now covers 22 countries plus a generic EU entry.
+- Italy (IT): an official source for the SdI part of the e-invoicing note (Agenzia delle Entrate, Guida alla fattura elettronica, December 2025). The forfettari date still rests on the secondary source. The values did not change.
+
 ## 1.4.0 (2026-11-21)
 - Added Jordan (JO): currency JOD, `einvoiceWarning` true, with an `einvoiceNote` on the national e-invoicing system of the Income and Sales Tax Department (businesses bound by it issue their invoices through it; since 1 April 2025 purchases count as expenses only with invoices from that system or one linked to it). Both sources are ISTD pages, `kind: "official"`, read 2026-11-21. No default tax rate: the general sales tax rate was not read on an official page yet, so `taxes` is empty and the alternative "General sales tax" has no rate. The dataset now covers 19 countries plus a generic EU entry.
 

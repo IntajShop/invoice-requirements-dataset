@@ -1,8 +1,8 @@
 {
   "_about": "Hand-maintained source list for presets.json. export_dataset.py merges it with site/assets/js/invoice/presets.js. Every preset code needs an entry here. kind: official = read on a government or tax-authority page; secondary = the fact came from secondary sources that quote the official text, which we did not read ourselves.",
   "meta": {
-    "version": "1.4.0",
-    "updated": "2026-11-21"
+    "version": "1.5.0",
+    "updated": "2026-12-04"
   },
   "countries": {
     "AE": {
@@ -253,6 +253,16 @@
           "kind": "secondary",
           "title": "DL 36/2022 art. 18 and Agenzia delle Entrate FAQ 150 of 22 Dec 2022, seen through secondary sources",
           "checked": "2026-10-11"
+        },
+        {
+          "covers": [
+            "einvoiceNote"
+          ],
+          "kind": "official",
+          "url": "https://www.agenziaentrate.gov.it/portale/documents/d/guest/guida_fattura_elettronica_dicembre_2025",
+          "title": "Agenzia delle Entrate, 'Guida alla fattura elettronica' (December 2025): XML invoices through the SdI",
+          "checked": "2026-12-03",
+          "note": "The forfettari date (2024) still rests on the secondary source above."
         }
       ]
     },
@@ -410,6 +420,77 @@
         }
       ],
       "noSourceReason": "No default tax rate: the general sales tax rate was not read on an official source yet, so taxes is empty and the alternative has no rate."
+    },
+    "CO": {
+      "name": "Colombia",
+      "sources": [
+        {
+          "covers": [
+            "taxes",
+            "alt"
+          ],
+          "kind": "official",
+          "url": "http://www.secretariasenado.gov.co/senado/basedoc/estatuto_tributario_pr019.html",
+          "title": "Estatuto Tributario, arts. 468 (IVA 19%) and 468-1 (5%), Secretaría del Senado",
+          "checked": "2026-12-03",
+          "note": "The 0% alternative is for exempt supplies (Estatuto Tributario arts. 477 and 481); those articles were not re-read for this release."
+        },
+        {
+          "covers": [
+            "einvoiceNote"
+          ],
+          "kind": "secondary",
+          "title": "DIAN electronic invoicing (factura electrónica de venta): seen through secondary sources; the DIAN pages did not load from our checker",
+          "checked": "2026-12-04"
+        }
+      ]
+    },
+    "CL": {
+      "name": "Chile",
+      "sources": [
+        {
+          "covers": [
+            "taxes"
+          ],
+          "kind": "official",
+          "url": "https://www.sii.cl/preguntas_frecuentes/impuestos_mensuales/001_130_0572.htm",
+          "title": "SII, Preguntas frecuentes: tasa del IVA (DL 825 art. 14)",
+          "checked": "2026-12-03"
+        },
+        {
+          "covers": [
+            "einvoiceNote"
+          ],
+          "kind": "secondary",
+          "url": "https://www.sii.cl/preguntas_frecuentes/factura_electronica/arbol_factura_electronica_2349.htm",
+          "title": "SII FAQ on electronic tax documents (DTE); the page describes issuing DTE, the obligation itself is seen through secondary sources",
+          "checked": "2026-12-04"
+        }
+      ]
+    },
+    "AR": {
+      "name": "Argentina",
+      "sources": [
+        {
+          "covers": [
+            "taxes",
+            "alt"
+          ],
+          "kind": "official",
+          "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/40000-44999/42701/texact.htm",
+          "title": "Ley de IVA t.o. 1997, art. 28 (InfoLEG): 21% general, 10.5% reduced, 27% for some utilities and telecoms",
+          "checked": "2026-12-03"
+        },
+        {
+          "covers": [
+            "einvoiceNote"
+          ],
+          "kind": "secondary",
+          "url": "https://www.afip.gob.ar/fe/",
+          "title": "ARCA 'Factura electrónica' section (issuing and authorisation of electronic invoices); the obligation itself is seen through secondary sources",
+          "checked": "2026-12-04"
+        }
+      ]
     }
   }
 }

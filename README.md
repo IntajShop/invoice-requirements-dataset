@@ -1,6 +1,6 @@
 # Invoice requirements dataset
 
-VAT and GST rates, tax ID labels, standard invoice notes and e-invoicing rules for 19 countries plus a generic EU entry. Each value comes with its source and the date we checked it (the US and Jordan entries have no default rate; the US entry cites nothing). It's one JSON file, licensed CC BY 4.0.
+VAT and GST rates, tax ID labels, standard invoice notes and e-invoicing rules for 22 countries plus a generic EU entry. Each value comes with its source and the date we checked it (the US and Jordan entries have no default rate; the US entry cites nothing). It's one JSON file, licensed CC BY 4.0.
 
 We maintain this data for the free [Intaj invoice maker](https://intaj.shop/tools/invoice-generator/?ref=ds-github), which uses it to suggest tax lines when you pick a currency. We publish it on its own because anyone building an invoicing script, an accounting side project or a spreadsheet needs the same lookups.
 
