@@ -1,8 +1,8 @@
 {
   "_about": "Hand-maintained source list for presets.json. export_dataset.py merges it with site/assets/js/invoice/presets.js. Every preset code needs an entry here. kind: official = read on a government or tax-authority page; secondary = the fact came from secondary sources that quote the official text, which we did not read ourselves.",
   "meta": {
-    "version": "1.5.0",
-    "updated": "2026-12-04"
+    "version": "1.6.1",
+    "updated": "2026-12-07"
   },
   "countries": {
     "AE": {
@@ -176,9 +176,10 @@
           "covers": [
             "einvoiceNote"
           ],
-          "kind": "secondary",
-          "title": "VeriFactu: RD 1007/2023, dates set by RDL 15/2025 of 2 Dec 2025 (BOE 3 Dec 2025); read in secondary sources quoting the BOE, not in the BOE itself. The 5 Oct 2026 announcement of a delay to Oct 2028 was not law when checked",
-          "checked": "2026-11-09"
+          "kind": "official",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-24840",
+          "title": "VeriFactu: RD 1007/2023, final provision 4 as amended by Real Decreto-ley 43/2026 of 24 Nov 2026 (BOE-A-2026-24701), read in the BOE consolidated text (updated 25 Nov 2026), and the AEAT note 'Ampliación del plazo de adaptación de los SIF' (25 Nov 2026): systems adapted before 6 Oct 2028",
+          "checked": "2026-12-07"
         }
       ]
     },
@@ -489,6 +490,30 @@
           "url": "https://www.afip.gob.ar/fe/",
           "title": "ARCA 'Factura electrónica' section (issuing and authorisation of electronic invoices); the obligation itself is seen through secondary sources",
           "checked": "2026-12-04"
+        }
+      ]
+    },
+    "MX": {
+      "name": "Mexico",
+      "sources": [
+        {
+          "covers": [
+            "taxes",
+            "alt"
+          ],
+          "kind": "official",
+          "url": "https://sidof.segob.gob.mx/notas/docFuente/5547485",
+          "title": "DOF 2018-12-31, Decreto de estímulos fiscales región fronteriza norte (considerandos: 16% general rate, 8% effective burden in the region), extended by the DOF 2025-12-31 decree until 31 December 2026",
+          "checked": "2026-12-06",
+          "note": "The 8% alternative applies only to businesses registered for the incentive, on goods delivered or services provided in the northern border region. Re-check before 2027-01-01. The southern border incentive and the 0% list (LIVA art. 2-A) were not read and are not offered."
+        },
+        {
+          "covers": [
+            "einvoiceNote"
+          ],
+          "kind": "secondary",
+          "title": "CFDI electronic invoicing stamped (timbrado) through SAT or an authorised provider (PAC); Código Fiscal de la Federación art. 29 not re-read for this release",
+          "checked": "2026-12-07"
         }
       ]
     }

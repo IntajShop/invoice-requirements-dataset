@@ -2,6 +2,12 @@
 
 Dates are when the change was published. Each source inside `presets.json` carries its own `checked` date.
 
+## 1.6.1 (2026-12-07)
+- Spain (ES): the VeriFactu part of `einvoiceNote` now follows Real Decreto-ley 43/2026 of 24 November 2026 (BOE-A-2026-24701), which amended final provision 4 of RD 1007/2023: invoicing systems must be adapted before 6 October 2028, for companies and the self-employed alike. The old dates (1 January 2027 companies, 1 July 2027 self-employed, from RDL 15/2025) no longer apply. Read in the BOE consolidated text of RD 1007/2023 (updated 25 November 2026) and the AEAT note of 25 November 2026, so that source is now `kind: "official"`. The B2B e-invoicing dates (Oct 2027 / Oct 2028) did not change.
+
+## 1.6.0 (2026-12-07)
+- Added Mexico (MX, MXN, RFC, IVA 16%). The 8% alternative is the northern border region incentive: only for businesses registered for it, on goods delivered or services provided in that region, valid until 31 December 2026 unless extended (DOF decree of 2018-12-31, extended by the DOF decree of 2025-12-31; read 2026-12-06). `einvoiceWarning` is true: tax invoices in Mexico are CFDI electronic invoices stamped through SAT or an authorised provider, so a PDF is a commercial invoice or quote only. That note is marked `kind: "secondary"`. The dataset now covers 23 countries plus a generic EU entry.
+
 ## 1.5.0 (2026-12-04)
 - Added Colombia (CO, COP, NIT, IVA 19% with 5% and 0% alternatives), Chile (CL, CLP, RUT, IVA 19%) and Argentina (AR, ARS, CUIT, IVA 21% with 10.5% and 27% alternatives). The rates were read at the official texts on 2026-12-03 (Estatuto Tributario arts. 468 and 468-1; SII FAQ on the IVA rate, DL 825 art. 14; Ley de IVA t.o. 1997 art. 28). All three carry `einvoiceWarning` true: tax invoices there are national electronic documents (DIAN, SII DTE, ARCA), so a PDF is a commercial invoice or quote only. Those e-invoicing notes are marked `kind: "secondary"`: we did not read the obligation in an official legal text. The dataset now covers 22 countries plus a generic EU entry.
 - Italy (IT): an official source for the SdI part of the e-invoicing note (Agenzia delle Entrate, Guida alla fattura elettronica, December 2025). The forfettari date still rests on the secondary source. The values did not change.

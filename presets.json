@@ -416,7 +416,7 @@
       ],
       "currency": "EUR",
       "einvExport": true,
-      "einvoiceNote": "Spain: mandatory B2B e-invoicing (Ley Crea y Crece, RD 238/2026) is phased in: companies over EUR 8M from Oct 2027, everyone else from Oct 2028. Separately, VeriFactu (RD 1007/2023, dates set by RDL 15/2025 of 2 Dec 2025, BOE 3 Dec 2025) requires compliant invoicing software that adds a QR code: from 1 Jan 2027 for companies, 1 Jul 2027 for the self-employed. A further delay to Oct 2028 was announced on 5 Oct 2026 but was not in the BOE when checked (9 Nov 2026). This app is not VeriFactu software.",
+      "einvoiceNote": "Spain: mandatory B2B e-invoicing (Ley Crea y Crece, RD 238/2026) is phased in: companies over EUR 8M from Oct 2027, everyone else from Oct 2028. Separately, VeriFactu (RD 1007/2023) requires compliant invoicing software that adds a QR code: Royal Decree-law 43/2026 of 24 Nov 2026 moved the deadline to before 6 Oct 2028 for companies and the self-employed alike (BOE and AEAT, checked 7 Dec 2026). This app is not VeriFactu software.",
       "einvoiceWarning": true,
       "name": "Spain",
       "notes": [
@@ -451,12 +451,13 @@
           "title": "Ley 18/2022 and RD 238/2026; the 2027/2028 dates come from secondary sources quoting Orden HAC/1028/2026, not read in the BOE"
         },
         {
-          "checked": "2026-11-09",
+          "checked": "2026-12-07",
           "covers": [
             "einvoiceNote"
           ],
-          "kind": "secondary",
-          "title": "VeriFactu: RD 1007/2023, dates set by RDL 15/2025 of 2 Dec 2025 (BOE 3 Dec 2025); read in secondary sources quoting the BOE, not in the BOE itself. The 5 Oct 2026 announcement of a delay to Oct 2028 was not law when checked"
+          "kind": "official",
+          "title": "VeriFactu: RD 1007/2023, final provision 4 as amended by Real Decreto-ley 43/2026 of 24 Nov 2026 (BOE-A-2026-24701), read in the BOE consolidated text (updated 25 Nov 2026), and the AEAT note 'Ampliación del plazo de adaptación de los SIF' (25 Nov 2026): systems adapted before 6 Oct 2028",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-24840"
         }
       ],
       "taxIdLabel": "NIF",
@@ -796,6 +797,48 @@
       ],
       "verified": true
     },
+    "MX": {
+      "alt": [
+        {
+          "name": "IVA (estímulo región fronteriza norte, hasta 2026-12-31)",
+          "rate": "8"
+        }
+      ],
+      "currency": "MXN",
+      "einvoiceNote": "Mexico: tax invoices are CFDI electronic invoices stamped (timbrado) through SAT or an authorised provider; a document from this app is a commercial invoice or quote only.",
+      "einvoiceWarning": true,
+      "name": "Mexico",
+      "notes": [],
+      "sources": [
+        {
+          "checked": "2026-12-06",
+          "covers": [
+            "taxes",
+            "alt"
+          ],
+          "kind": "official",
+          "note": "The 8% alternative applies only to businesses registered for the incentive, on goods delivered or services provided in the northern border region. Re-check before 2027-01-01. The southern border incentive and the 0% list (LIVA art. 2-A) were not read and are not offered.",
+          "title": "DOF 2018-12-31, Decreto de estímulos fiscales región fronteriza norte (considerandos: 16% general rate, 8% effective burden in the region), extended by the DOF 2025-12-31 decree until 31 December 2026",
+          "url": "https://sidof.segob.gob.mx/notas/docFuente/5547485"
+        },
+        {
+          "checked": "2026-12-07",
+          "covers": [
+            "einvoiceNote"
+          ],
+          "kind": "secondary",
+          "title": "CFDI electronic invoicing stamped (timbrado) through SAT or an authorised provider (PAC); Código Fiscal de la Federación art. 29 not re-read for this release"
+        }
+      ],
+      "taxIdLabel": "RFC",
+      "taxes": [
+        {
+          "name": "IVA",
+          "rate": "16"
+        }
+      ],
+      "verified": true
+    },
     "NL": {
       "alt": [
         {
@@ -945,11 +988,11 @@
       "verified": true
     }
   },
-  "countryCount": 23,
+  "countryCount": 24,
   "disclaimer": "Not tax or legal advice. Rates and rules change; verify every value with the official source before you rely on it.",
   "license": "CC-BY-4.0",
   "name": "Invoice requirements dataset",
-  "updated": "2026-12-04",
+  "updated": "2026-12-07",
   "usedBy": "https://intaj.shop/tools/invoice-generator/?ref=dataset",
-  "version": "1.5.0"
+  "version": "1.6.1"
 }
