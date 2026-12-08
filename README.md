@@ -1,6 +1,6 @@
 # Invoice requirements dataset
 
-VAT and GST rates, tax ID labels, standard invoice notes and e-invoicing rules for 22 countries plus a generic EU entry. Each value comes with its source and the date we checked it (the US and Jordan entries have no default rate; the US entry cites nothing). It's one JSON file, licensed CC BY 4.0.
+VAT and GST rates, tax ID labels, standard invoice notes and e-invoicing rules for 23 countries plus a generic EU entry. Each value comes with its source and the date we checked it (the US, Brazil and Jordan entries have no default rate; the US entry cites nothing). It's one JSON file, licensed CC BY 4.0.
 
 We maintain this data for the free [Intaj invoice maker](https://intaj.shop/tools/invoice-generator/?ref=ds-github), which uses it to suggest tax lines when you pick a currency. We publish it on its own because anyone building an invoicing script, an accounting side project or a spreadsheet needs the same lookups.
 
@@ -124,9 +124,9 @@ Found a wrong or outdated value? Email support@intaj.shop with a link to the off
 
 [CC BY 4.0](LICENSE). You can use, adapt and redistribute the data, commercially too, as long as you credit the source. For example:
 
-> Invoice requirements dataset by Intaj, https://intaj.shop/data/invoice-requirements/, CC BY 4.0. Version 1.4.0, updated 2026-11-21.
+> Invoice requirements dataset by Intaj, https://intaj.shop/data/invoice-requirements/, CC BY 4.0. Version 1.6.1, updated 2026-12-07.
 
-A fixed copy of each version is archived on Zenodo with a DOI. Version 1.4.0: [10.5281/zenodo.24657282](https://doi.org/10.5281/zenodo.24657282). To cite every version at once: [10.5281/zenodo.24657281](https://doi.org/10.5281/zenodo.24657281).
+A fixed copy of each version is archived on Zenodo with a DOI. Version 1.6.1: [10.5281/zenodo.24967598](https://doi.org/10.5281/zenodo.24967598). To cite every version at once: [10.5281/zenodo.24657281](https://doi.org/10.5281/zenodo.24657281).
 
 The license covers this compilation. The official texts it points to belong to their publishers.
 
